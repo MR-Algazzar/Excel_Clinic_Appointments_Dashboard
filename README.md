@@ -6,7 +6,7 @@ This project delivers an end-to-end healthcare analytics and operational dashboa
 ---
 
 ## 🗂️ Workbook Architecture
-The Excel workbook (`003_Clinic_Appointments_Project.xlsx`) is structured into four sequential, professional tabs:
+The Excel workbook (`Excel_Clinic_Appointments_Dashboard.xlsx`) is structured into four sequential, professional tabs:
 
 1. **`Data`**: Contains the raw, uncleaned dataset (5,120 rows) capturing patient appointments, timestamps, locations, departments, doctors, visit types, billing components, and satisfaction scores.
 2. **`Clean_Data`**: The standardized, deduplicated core dataset (5,000 rows across 23 engineered columns) ready for analysis and reporting.
