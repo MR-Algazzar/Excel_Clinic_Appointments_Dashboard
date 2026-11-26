@@ -49,7 +49,7 @@ The dashboard tracks 5 core performance indicators across a filtered portfolio o
 * **Security & Access Control:** The dashboard sheet is protected with unlocked controls, allowing end-users to filter data seamlessly while preventing accidental formula or layout modifications.
 
 > **Dashboard Preview:**
-> <img width="1564" height="747" alt="image" src="https://github.com/user-attachments/assets/1a933626-df44-44c1-baf7-f518f368a919" />
+> <img width="1545" height="756" alt="Screenshot 2026-11-19 003634" src="https://github.com/user-attachments/assets/2ae14f67-dbb4-4ae0-8068-0b9ec725884a" />
 > *(Description: Screenshot of the full interactive Excel dashboard showing the top KPI cards, the left-side control panel with slicers/timeline, and the 6 core analytics charts).*
 
 ---
