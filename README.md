@@ -1,4 +1,4 @@
-# 🏥 Clinic Appointments & Healthcare Operations Dashboard
+# 🏥 Clinic Appointments Dashboard
 
 ## 📌 Project Overview
 This project delivers an end-to-end healthcare analytics and operational dashboard built in **Microsoft Excel**. It takes raw, uncleaned appointment records and transforms them into a fully automated, interactive executive reporting tool. The dashboard is designed to provide clinic stakeholders with real-time visibility into patient volume, revenue generation, departmental performance, wait times, and cancellation rates.
